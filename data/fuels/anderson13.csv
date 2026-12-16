@@ -1,0 +1,18 @@
+# Anderson (1982) 13 standard fire behavior fuel models, INT-GTR-122.
+# Loads in tons/acre, SAV in 1/ft, depth in ft, dead moisture of extinction in percent.
+# 10-h SAV = 109 1/ft and 100-h SAV = 30 1/ft for all models; heat content 8000 BTU/lb.
+# Live load of FM2 is herbaceous; live load of FM4/5/7/10 is woody. All 13 models are static.
+model,name,load_1h,load_10h,load_100h,load_live_herb,load_live_woody,sav_1h,sav_live_herb,sav_live_woody,depth_ft,mx_dead_pct
+1,Short grass (1 ft),0.74,0,0,0,0,3500,1500,1500,1.0,12
+2,Timber (grass and understory),2.00,1.00,0.50,0.50,0,3000,1500,1500,1.0,15
+3,Tall grass (2.5 ft),3.01,0,0,0,0,1500,1500,1500,2.5,25
+4,Chaparral (6 ft),5.01,4.01,2.00,0,5.01,2000,1500,1500,6.0,20
+5,Brush (2 ft),1.00,0.50,0,0,2.00,2000,1500,1500,2.0,20
+6,Dormant brush / hardwood slash,1.50,2.50,2.00,0,0,1750,1500,1500,2.5,25
+7,Southern rough,1.13,1.87,1.50,0,0.37,1750,1500,1550,2.5,40
+8,Closed timber litter,1.50,1.00,2.50,0,0,2000,1500,1500,0.2,30
+9,Hardwood litter,2.92,0.41,0.15,0,0,2500,1500,1500,0.2,25
+10,Timber (litter and understory),3.01,2.00,5.01,0,2.00,2000,1500,1500,1.0,25
+11,Light logging slash,1.50,4.51,5.51,0,0,1500,1500,1500,1.0,15
+12,Medium logging slash,4.01,14.03,16.53,0,0,1500,1500,1500,2.3,20
+13,Heavy logging slash,7.01,23.04,28.05,0,0,1500,1500,1500,3.0,25

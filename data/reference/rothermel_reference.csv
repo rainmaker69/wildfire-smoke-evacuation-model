@@ -1,0 +1,12 @@
+# Reference surface rate-of-spread values for the Rothermel acceptance check.
+# STATUS: PENDING. Rows below define the test conditions; ros_ref_ftmin must be filled with
+# values from an independent implementation (BehavePlus 6 "Surface" module, no wind limit,
+# direct midflame wind, slope 0) before the acceptance test can pass. Leave blank = pending.
+# Moistures are fractions (0.06 = 6 %). Midflame wind in mi/h. Slope as percent.
+case_id,model,m_1h,m_10h,m_100h,m_live_herb,m_live_woody,midflame_wind_mph,slope_pct,ros_ref_ftmin,source
+fm1_d2,1,0.06,0.07,0.08,0.60,0.90,5,0,,
+fm2_d2,2,0.06,0.07,0.08,0.60,0.90,5,0,,
+fm4_d2,4,0.06,0.07,0.08,0.60,0.90,5,0,,
+fm8_d2,8,0.06,0.07,0.08,0.60,0.90,5,0,,
+fm10_d2,10,0.06,0.07,0.08,0.60,0.90,5,0,,
+fm1_calm_slope,1,0.06,0.07,0.08,0.60,0.90,0,30,,

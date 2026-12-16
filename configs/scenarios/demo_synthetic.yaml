@@ -1,0 +1,50 @@
+# Synthetic demo scenario wiring all sub-models together. Paths are relative to repo root.
+name: demo_synthetic
+duration_h: 6
+time_step_s: 60
+seed: 42
+
+fire:
+  domain:
+    crs: "EPSG:32610"           # UTM 10N
+    origin_xy_m: [700000, 4320000]
+    shape: [200, 200]
+    cell_size_m: 30
+  fuel_model_default: "2"       # Anderson 13
+  fuel_raster: null             # TODO: LANDFIRE FBFM13 GeoTIFF upload
+  terrain_raster: null          # TODO: DEM upload
+  moisture: {d1: 0.05, d10: 0.06, d100: 0.08, lh: 0.60, lw: 0.90}
+  ignitions:
+    - {xy_m: [703000, 4323000], time_s: 0}
+  spread_solver: cellular_automaton   # | level_set (M2b)
+
+weather:
+  ambient:
+    wind_speed_20ft_mph: 15
+    wind_dir_from_deg: 225
+    wind_adjustment_factor: 0.4
+    stability_class: D
+  fire_feedback: true
+
+smoke:
+  pm25_emission_factor_g_kg: 15.0
+  contour_levels_ug_m3: [35, 55, 150, 250]
+
+evacuation:
+  osm_file: data/samples/synthetic_town.osm
+  households_per_node: 3
+  shelters: [n9]
+  alerts:
+    zones: {Z1: 1800, Z2: 3600}   # zone -> warning issue time (s after ignition)
+    reach_probability: 0.85
+    delay_lognormal_median_s: 900
+    delay_lognormal_sigma: 0.8
+  information:
+    perception_radius_m: 500
+    closure_info_lag_s: 600
+
+validation:
+  burn_scar: data/samples/synthetic_burn_scar.geojson
+  event_log: data/samples/event_log_sample.csv
+  sorensen_threshold: 0.70
+  evac_time_tolerance: 0.10
