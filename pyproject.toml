@@ -7,6 +7,7 @@ name = "wildfire-coupled"
 version = "0.0.1"
 description = "Coupled wildfire spread, fire-atmosphere feedback, smoke transport and evacuation simulation"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.11"
 dependencies = [
   "numpy>=1.26",

@@ -81,3 +81,9 @@ tests/                    pytest suite (one file per area + acceptance)
 * Spatial data is projected to UTM metres; GeoJSON outputs are WGS84.
 * Unimplemented functionality raises `NotImplementedError("... milestone Mx")` and is
   covered by a test so it can't silently pass.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Fuel-model parameters in `data/fuels/` are from
+Anderson (1982), USDA Forest Service INT-GTR-122, a US Government publication in the
+public domain.
