@@ -1,0 +1,16 @@
+# Acceptance criterion 3: the gridded smoke transport solver must reproduce the analytic
+# Gaussian plume within the stated tolerance in this steady, uniform-wind case.
+name: steady_point_source_D
+emission_rate_g_s: 100.0        # Q
+wind_speed_m_s: 5.0             # u, uniform, along +x
+effective_height_m: 50.0        # H (no plume rise, fixed)
+stability_class: D              # Pasquill-Gifford, Briggs rural sigmas
+receptor_height_m: 1.5
+domain:
+  x_m: [100.0, 5000.0]
+  y_m: [-1000.0, 1000.0]
+  dx_m: 50.0
+compare:
+  metric: relative_l2           # ||C_num - C_ana||_2 / ||C_ana||_2 over x in [500, 5000] m
+  x_min_m: 500.0
+  tolerance: 0.10

@@ -1,0 +1,16 @@
+{
+  "type": "FeatureCollection",
+  "name": "SYNTHETIC burn scar for pipeline testing (not a real fire)",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"event": "synthetic", "end_time_s": 21600},
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[-120.735, 38.975], [-120.715, 38.972], [-120.700, 38.982],
+                         [-120.705, 38.990], [-120.725, 38.988], [-120.738, 38.982],
+                         [-120.735, 38.975]]]
+      }
+    }
+  ]
+}
